@@ -1,16 +1,14 @@
-## Hi there 👋
+# SH4RM1N
 
-<!--
-**SharminAI/SharminAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systemic Heuristic Autonomous Resource for Management & Intelligence Network**  
+Local-first AI engineering workspace · Dhaka (`UTC+6`)
 
-Here are some ideas to get you started:
+### Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Local-first systems:** Bare-metal Python (`uv`, FastAPI, SQLite FTS5), native Apple Silicon MLX / `llama.cpp`, and multi-model memory graphs (SurrealDB).
+- **Zero-bloat interfaces:** Buildless, offline-first PWAs and sharp, functional tooling without unnecessary cloud wrappers.
+- **Verification over noise:** Grounded in primary artifacts, reproducible tests, and clean architecture.
+
+### Philosophy
+
+Start clean. Build brick by brick. Ship work that matters.
